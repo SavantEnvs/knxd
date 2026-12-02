@@ -1,0 +1,10 @@
+project: savantenvs/knxd
+target: busmon_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/busmon_decode/testsuite
+
+cmds:
+  - cmd: /mayhem/busmon_decode
+    libfuzzer: true
+    timeout: 5

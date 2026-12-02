@@ -1,0 +1,10 @@
+project: savantenvs/knxd
+target: emi_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/emi_decode/testsuite
+
+cmds:
+  - cmd: /mayhem/emi_decode
+    libfuzzer: true
+    timeout: 5

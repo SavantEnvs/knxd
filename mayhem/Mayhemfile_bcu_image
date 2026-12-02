@@ -1,0 +1,10 @@
+project: savantenvs/knxd
+target: bcu_image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bcu_image/testsuite
+
+cmds:
+  - cmd: /mayhem/bcu_image
+    libfuzzer: true
+    timeout: 5
